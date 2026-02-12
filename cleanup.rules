@@ -1,0 +1,23 @@
+# --- cleanup.rules ---
+
+# 1. Remove specific files (matches filename in ANY folder)
+admin.txt
+passwords.json
+
+# 2. Remove by extension (matches in ANY folder)
+*.xlsx
+*.log
+*.html
+docs/requests/patient_search_req.js
+
+# 3. Special Case: Remove all TOMLs in e2e_tests, but keep demo.toml
+e2e_tests/*.toml
+!e2e_tests/demo.toml
+
+# 4. Add new findings from the Hunter script here...
+# backend/tests/old_mock_data.json
+tests/integration/conftest.py
+tests/integration/test_chronic_followup.py
+yxmb_compat_engine/patient_search_req.js
+yxmb_compat_engine/compat/get_mz_data.py
+yxmb_compat_engine/get_mz_data.py
